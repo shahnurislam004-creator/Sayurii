@@ -2,7 +2,7 @@ const {
   SlashCommandBuilder, PermissionFlagsBits: P, InteractionContextType, ChannelType, EmbedBuilder, MessageFlags,
 } = require('discord.js');
 const db = require('../../utils/database');
-const { logEvent } = require('../../utils/logger');
+const { logEvent } = require('../../../utils/database');
 
 const TEXT_TYPES = [ChannelType.GuildText, ChannelType.GuildAnnouncement];
 const EPHEMERAL = MessageFlags.Ephemeral;
