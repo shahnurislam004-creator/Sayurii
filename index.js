@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { Client, Collection, GatewayIntentBits, Partials } = require('discord.js');
 const config = require('./config');
-const db = require('./utils/database');
+const db = require('../../../utils/database');
 const { loadCommands } = require('./utils/loadCommands');
 
 const client = new Client({
