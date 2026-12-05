@@ -1,7 +1,7 @@
 const {
   SlashCommandBuilder, PermissionFlagsBits: P, InteractionContextType, ChannelType, EmbedBuilder, MessageFlags,
 } = require('discord.js');
-const db = require('../../database');
+const db = require('../../utils/database');
 const { logEvent } = require('../../utils/logger');
 
 const TEXT_TYPES = [ChannelType.GuildText, ChannelType.GuildAnnouncement];
